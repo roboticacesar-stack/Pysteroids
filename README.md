@@ -20,3 +20,6 @@ La StarRunner-01
 Y tú eres su piloto. Tu misión es simple… ¡ESQUIVAR! Esquivar hasta el final. Dominar el caos.
 Luchar contra la oscuridad del espacio… moviendo una nave sólida como un pixel, humilde como una línea de código, poderosa como el ingenio humano. 
 Cada asteroide que esquivas aumenta tu reputación. Cada segundo que sobrevives, la velocidad del peligro crece. El universo quiere eliminarte… Pero tú estás aquí para demostrar por qué los videojuegos clásicos nunca mueren.
+
+Instrucciones 
+Mueve tu nave con las flechas, y presiona R para reiniciar el juego cuando mueras. 
